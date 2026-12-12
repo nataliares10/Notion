@@ -433,3 +433,18 @@ Base de nov/26 na sandbox antes dos testes (igual ao original): Cartões 200, À
 2. Aprovar quais lotes executar e onde (MASTER nova ou F1).
 3. Para destravar FORM-*: colar aqui o código das fórmulas de `Competência`, `Mês de Pagamento (cartão)`, `Gastos de consumo`, `Saldo em caixa`, `Taxa de poupança` e `⚠️ Pendência`, ou mandar prints.
 4. Depois de 60 min, a cota de consulta volta e consigo revalidar Entradas, Orçamento, Cartões, Dívidas e Metas.
+
+---
+
+## 11. Atualização de 12/12/2026 — estado do workspace
+
+- A página da sandbox (`41e4e98d4af3816087ccd72f2d473292`) foi renomeada pela autora para **"Dashboard Financeiro 2027 Pessoal"** e passou a ter **dados financeiros reais**. Ela deixou de ser ambiente de teste. A auditoria **não escreve mais nela**, e nenhum valor real é reproduzido neste relatório.
+- Os lançamentos de teste QA-015 a QA-019 e o responsável fictício não aparecem mais na busca: foram removidos ou estão na lixeira.
+- A propriedade `👤 Responsável` foi renomeada para `Responsável`, e apareceram as propriedades `Grupo (nome)`, `Mês atual (texto)` e `Valor Parcelado (próprio)`. Vários textos que o relatório recomendava mudar foram alterados:
+  - Guia aponta o mês de exemplo.
+  - Aviso de 1 gráfico no plano gratuito.
+  - Alerta do mês reescrito.
+  - "Acertos com pessoas".
+- Existe uma página nova, **"Dashboard Financeiro 2027"** (`4274e98d4af38084bd3bedd20a2657ea`), editada em 30/11. Ela ainda não foi auditada. F2, F3 e "Controle Financeiro 2026" foram movidos para "Bem vinda ao Caos! / Arquivo".
+- **Testes de aceite T1 a T7 do Lote 3b: NOT TESTED.** O ambiente de teste deixou de existir antes da verificação, e não há prints dos resultados.
+- Próximo passo: definir qual página é a MASTER do produto e criar uma sandbox nova a partir dela, para rodar T1 a T7 e reauditar as mudanças feitas depois de 20/11.
